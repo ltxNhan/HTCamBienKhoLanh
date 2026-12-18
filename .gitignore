@@ -1,0 +1,15 @@
+# Compiled Java bytecode
+*.class
+server/out/
+client/out/
+
+# Runtime logs (giữ lại thư mục server/logs qua .gitkeep)
+server/logs/*.csv
+server/logs/*.log
+
+# Local IDE / OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
